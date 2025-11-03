@@ -1,0 +1,17 @@
+[
+  {
+    "id": 0,
+    "widgetType": "Display",
+    "variableName": "a",
+    "x": 30,
+    "y": 30
+  },
+  {
+    "id": 1,
+    "widgetType": "Set",
+    "variableName": "a",
+    "x": 266,
+    "y": 30,
+    "type": "int"
+  }
+]
